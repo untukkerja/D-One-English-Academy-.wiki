@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>D'One English Academy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/logo.png">
+</head>
+<body>
+  <div class="background-images"></div>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="assets/logo.png" alt="Logo D'One English Academy" />
+        <span>D’One English Academy</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#intro">Pengenalan</a></li>
+        <li><a href="#keunggulan">Keunggulan</a></li>
+        <li><a href="#misi">Misi</a></li>
+        <li><a href="#alamat">Alamat</a></li>
+        <li><a href="#kontak" class="contact-btn">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="intro">
+      <div class="hero-content">
+        <h1 class="fade-in">🌟 D’One English Academy</h1>
+        <h2 class="slide-up">📍 Tempat Terbaik untuk Menguasai Bahasa Inggris!</h2>
+        <p class="section-desc">D’One English Academy adalah lembaga bimbingan belajar bahasa Inggris yang berkomitmen membantu siswa dari berbagai usia dan latar belakang untuk menguasai bahasa Inggris secara aktif dan percaya diri. Kami menghadirkan metode pembelajaran yang interaktif, menyenangkan, dan terarah, didukung oleh pengajar profesional dan berpengalaman.</p>
+      </div>
+    </section>
+
+    <section class="section" id="keunggulan">
+      <h2 class="section-title">💡 Mengapa Memilih D’One English Academy?</h2>
+      <ul class="feature-list">
+        <li>✅ <b>Program Lengkap:</b> Mulai dari English for Kids, Conversation Class, Grammar Mastery, hingga TOEFL/IELTS Preparation.</li>
+        <li>✅ <b>Metode Modern:</b> Pendekatan komunikatif dan praktikal yang membuat siswa aktif berbicara sejak hari pertama.</li>
+        <li>✅ <b>Tenaga Pengajar Kompeten:</b> Guru berpengalaman, ramah, dan berdedikasi tinggi.</li>
+        <li>✅ <b>Kelas Fleksibel:</b> Tersedia kelas online dan offline sesuai kebutuhan Anda.</li>
+        <li>✅ <b>Lingkungan Belajar Nyaman:</b> Ruang kelas kondusif, media pembelajaran interaktif.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="misi">
+      <h2 class="section-title">🎯 Misi Kami</h2>
+      <p class="section-desc">Membantu setiap siswa meningkatkan kemampuan bahasa Inggris secara signifikan untuk mendukung pendidikan, karier, dan kehidupan global mereka.</p>
+    </section>
+
+    <section class="section alamat-section" id="alamat">
+      <h2 class="section-title">📍 Alamat</h2>
+      <p class="section-desc">Perum Bukit Bambe EG-19 RT24/RW06 Driyorejo Gresik</p>
+    </section>
+
+    <section class="section contact-section" id="kontak">
+      <h2 class="section-title">📞 Hubungi Kami</h2>
+      <ul class="contact-list">
+        <li>📍 Alamat: <span>Perum Bukit Bambe EG-19 RT24/RW06 Driyorejo Gresik</span></li>
+        <li>📱 WA/Telepon: <a href="https://wa.me/6285236849052" target="_blank">+62 852-3684-9052</a></li>
+        <li>🌐 IG/FB: <a href="https://instagram.com/doneenglishacademy" target="_blank">@doneenglishacademy</a></li>
+        <li>📧 Email: <a href="mailto:doneenglishacademy@gmail.com">doneenglishacademy@gmail.com</a></li>
+      </ul>
+      <a href="mailto:doneenglishacademy@gmail.com" class="contact-btn pulse">Kirim Email</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 D'One English Academy. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
